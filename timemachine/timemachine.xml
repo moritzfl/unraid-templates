@@ -13,7 +13,7 @@
   <Category>Backup: Status:Stable</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://upload.wikimedia.org/wikipedia/de/f/f4/Time_Machine_%28Apple%29_Logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/moritzfl/unraid-templates/main/images/timemachine-icon.png</Icon>
   <ExtraParams>--hostname timemachine</ExtraParams>
   <PostArgs/>
   <CPUset/>
